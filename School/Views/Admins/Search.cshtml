@@ -1,0 +1,66 @@
+﻿@model IEnumerable<School.Models.DataSchoolWorked>
+    <h1 class="panel-heading">نتائج البحث</h1>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Schcool.SchoolName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberSubscribersId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberS)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ReceivedDate)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.TeypDevice)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberDevice)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.internet)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Room)
+        </th>
+
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.Schcool.SchoolName)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberSubscribersId)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberS)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.ReceivedDate)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.TeypDevice)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberDevice)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.internet)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Room)
+        </td>
+      
+        <td>
+   
+        </td>
+    </tr>
+}
+
+</table>

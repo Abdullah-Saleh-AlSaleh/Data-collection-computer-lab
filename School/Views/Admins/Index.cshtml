@@ -1,0 +1,136 @@
+﻿
+<html lang="en" dir="rtl">
+<head>
+    <title>Login V16</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--===============================================================================================-->
+    <link rel="icon" type="image/png" href="~/img/icons/favicon.ico" />
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/vendor/bootstrap/css/bootstrap.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/fonts/font-awesome-4.7.0/css/font-awesome.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/fonts/Linearicons-Free-v1.0.0/icon-font.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/vendor/animate/animate.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/vendor/css-hamburgers/hamburgers.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/vendor/animsition/css/animsition.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/vendor/select2/select2.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/vendor/daterangepicker/daterangepicker.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/Content/util.css">
+    <link rel="stylesheet" type="text/css" href="~/Content/main.css">
+
+    <!--===============================================================================================-->
+</head>
+<body>
+
+
+    <div class="limiter">
+        @using Microsoft.AspNet.Identity
+        @model IEnumerable<School.Models.DataSchcool>
+
+        @if (Request.IsAuthenticated)
+        {
+            using (Html.BeginForm("LogOff", "Account", FormMethod.Post, new { id = "logoutForm", @class = "" }))
+            {
+                @Html.AntiForgeryToken()
+
+                <ul class="">
+                    <li>
+
+
+                        @Html.ActionLink(" الرقم الوزاري :" + User.Identity.GetUserName() + " ", "Index", routeValues: null, htmlAttributes: new { title = "Manage" })
+                    </li>
+                    <li><a href="javascript:document.getElementById('logoutForm').submit()">خروج </a></li>
+                </ul>
+            }
+        }
+        <div class="container-login100" style="background-image: url('/img/uu.jpg');">
+            <!----------------------------------------------------->
+            <div class="card mb-3" style="width:100%; height:60%">
+                <img src="/img/MOELogoPNG.png" class="card-img-top" alt="..." width="100%" height="60%">
+                <div class="card-body">
+
+
+                    <div class="container-login100-form-btn m-t-32">
+
+                    </div>
+                </div>
+            </div>
+            <!------------------------------------->
+            <div class="wrap-login100 p-t-30 p-b-50">
+
+
+                <form class="login100-form validate-form p-b-33 p-t-5" action="./DataSchoolWorkeds/IndexEdit">
+                    <span class="login100-form-title p-b-41" style="color:black; padding-top:7% ; padding-bottom:7% ; font-family:'Arabic Typesetting'; font-size:39px">
+                        تعديل بيانات المعامل
+                    </span>
+                    <div class="container-login100-form-btn m-t-32">
+                        <button class="login100-form-btn" style="font-family:'Arabic Typesetting'; font-size:39px">
+                            تعديل
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+            <div class="wrap-login100 p-t-30 p-b-50" style="margin:5%">
+
+
+                <form class="login100-form validate-form p-b-33 p-t-5">
+                    <span class="login100-form-title p-b-41" style="color:black; padding-top:8% ; padding-bottom:8% ; font-family:'Arabic Typesetting'; font-size:39px">
+                        التقارير
+                    </span>
+                    <div class="container-login100-form-btn m-t-32">
+            
+                        <select name="menu1" id="menu1"  style="font-family:'Arabic Typesetting'; font-size:25px">
+                            <option value="" selected> </option>
+                            <option value="t1">احصائية بعدد المعامل في كل مدرسة</option>
+                            <option value="t2">إحصائية بأسماء المدارس التي يوجد فيها معامل</option>
+                            <option value="t3">إحصائية بأسماء المدارس التي لا يوجد فيها معامل</option>
+                            <option value="t4">بيان بأسماء المدارس التي انتهت اعمار معاملها الافتراضية</option>
+                            <option value="t5">بيان بالمعامل التي لا يتوفر فيها انترنت</option>
+                            <option value="t6">بيان بأسماء المدارس  التي بحاجة الى معمل إضافي</option>
+
+                        </select>
+                        <script type="text/javascript">
+ var urlmenu = document.getElementById( 'menu1' );
+ urlmenu.onchange = function() {
+      window.open( this.options[ this.selectedIndex ].value );
+ };
+                        </script>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="dropDownSelect1"></div>
+    
+    <!--===============================================================================================-->
+    <script src="~/vendor/jquery/jquery-3.2.1.min.js"></script>
+    <!--===============================================================================================-->
+    <script src="~/vendor/animsition/js/animsition.min.js"></script>
+    <!--===============================================================================================-->
+    <script src="~/vendor/bootstrap/js/popper.js"></script>
+    <script src="~/vendor/bootstrap/js/bootstrap.min.js"></script>
+    <!--===============================================================================================-->
+    <script src="~/vendor/select2/select2.min.js"></script>
+    <!--===============================================================================================-->
+    <script src="~/vendor/daterangepicker/moment.min.js"></script>
+    <script src="~/vendor/daterangepicker/daterangepicker.js"></script>
+    <!--===============================================================================================-->
+    <script src="~/vendor/countdowntime/countdowntime.js"></script>
+    <!--===============================================================================================-->
+    <script src="~/Scripts/main.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,46 @@
+﻿@model IEnumerable<School.Models.DataSchoolWorked>
+
+
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Schcool.SchoolId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Schcool.SchoolName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberSubscribersId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberS)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ReceivedDate)
+        </th>
+
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.Schcool.SchoolId)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Schcool.SchoolName)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberSubscribersId)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberS)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.ReceivedDate)
+        </td>
+       
+    </tr>
+}
+
+</table>

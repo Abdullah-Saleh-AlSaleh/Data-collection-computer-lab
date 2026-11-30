@@ -1,0 +1,290 @@
+﻿@model School.Models.DataSchoolWorked
+@using Microsoft.AspNet.Identity
+
+
+
+@*@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+            <h4>DataSchoolWorked</h4>
+            <hr />
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            <div class="form-group">
+                @Html.LabelFor(model => model.NumberSubscribersId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.NumberSubscribersId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.NumberSubscribersId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.NumberS, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.NumberS, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.NumberS, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ReceivedDate, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ReceivedDate, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ReceivedDate, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.TeypDevice, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.TeypDevice, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.TeypDevice, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.NumberDevice, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.NumberDevice, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.NumberDevice, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.Yse, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    <div class="checkbox">
+                        @Html.EditorFor(model => model.Yse)
+                        @Html.ValidationMessageFor(model => model.Yse, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.NO, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    <div class="checkbox">
+                        @Html.EditorFor(model => model.NO)
+                        @Html.ValidationMessageFor(model => model.NO, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.Yse2, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    <div class="checkbox">
+                        @Html.EditorFor(model => model.Yse2)
+                        @Html.ValidationMessageFor(model => model.Yse2, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.NO2, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    <div class="checkbox">
+                        @Html.EditorFor(model => model.NO2)
+                        @Html.ValidationMessageFor(model => model.NO2, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Create" class="btn btn-default" />
+                </div>
+            </div>
+        </div>
+
+}*@
+<html lang="en">
+<head>
+    <!-- Required meta tags-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Colorlib Templates">
+    <meta name="author" content="Colorlib">
+    <meta name="keywords" content="Colorlib Templates">
+    <!-- Title Page-->
+    <title>
+        اضافة معمل
+    </title>
+    <!-- Icons font CSS-->
+    <link href="~/vendor/mdi-font/css/material-design-iconic-font.min.css" rel="stylesheet" media="all">
+    <link href="~/vendor/font-awesome-4.7/css/font-awesome.min.css" rel="stylesheet" media="all">
+    <!-- Font special for pages-->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+
+    <!-- Vendor CSS-->
+    <link href="~/vendor/select2/select2.min.css" rel="stylesheet" media="all">
+    <link href="~/vendor/datepicker/daterangepicker.css" rel="stylesheet" media="all">
+
+    <!-- Main CSS-->
+    <link href="~/Content/main.css" rel="stylesheet" media="all">
+
+    
+</head>
+<body dir="rtl" style="background-image: url('img/uu.jpg');">
+    <div class="page-wrapper bg-gra-02 p-t-130 p-b-100 font-poppins">
+        <div class="wrapper wrapper--w680">
+            <div class="card card-4">
+                <div class="card-body">
+                    <h2 class="title">اضافة معمل</h2>
+                    @using (Html.BeginForm())
+                    {
+                        @Html.AntiForgeryToken()
+                        @*<form method="POST" action="login/indexSchool.html">*@
+                        <div class="row row-space">
+                            <div class="col-2">
+                                <div class="input-group">
+                                    <label class="label">الرقم الوزاري</label>
+                                    <input type="text" class="input--style-4" title="الرقم الوزاري" disabled placeholder="@Html.DisplayName(User.Identity.GetUserName())">
+                                    @*<input class="input--style-4" type="number" name="UserName">*@
+                                </div>
+                            </div>
+                        </div>
+                            <div class="row row-space">
+                                <div class="col-2">
+                                    <div class="input-group">
+                                        <div class="input-group">
+                                            <label class="label">رقم المنافسة</label>
+                                            @Html.EditorFor(model => model.NumberSubscribersId, new { htmlAttributes = new { @class = "input--style-4" } })
+                                            @Html.ValidationMessageFor(model => model.NumberSubscribersId, "", new { @class = "text-danger" })
+                                            @*<input class="input--style-4" type="number" name="NumberMn">*@
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row row-space">
+                                <div class="col-2">
+                                    <div class="input-group">
+                                        <label class="label">رقم المعمل</label>
+                                        <div class="p-t-10">
+                                            @Html.EditorFor(model => model.NumberS, new { htmlAttributes = new { @class = "input--style-4" } })
+                                            @Html.ValidationMessageFor(model => model.NumberS, "", new { @class = "text-danger" })
+                                            @*<input class="input--style-4" type="number" name="NumberMa">*@
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-2">
+                                <div class="input-group">
+                                    <label class="label">تاريخ الاستلام</label>
+                                    <div class="input-group-icon">
+                                        @Html.EditorFor(model => model.ReceivedDate, new { htmlAttributes = new { @class = "input--style-4 " ,@type="text",@id="ReceivedDate" } })
+                                        @Html.ValidationMessageFor(model => model.ReceivedDate, "", new { @class = "text-danger" })
+                                        @*<input class="input--style-4 js-datepicker" type="text" name="birthday">*@
+                                        <i class="zmdi zmdi-calendar-note input-icon js-btn-calendar"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row row-space">
+                                <div class="col-2">
+                                    <div class="input-group">
+                                        <label class="label">نوع الأجهزة</label>
+                                        <div class="p-t-10">
+                                            @Html.EditorFor(model => model.TeypDevice, new { htmlAttributes = new { @class = "input--style-4" } })
+                                            @Html.ValidationMessageFor(model => model.TeypDevice, "", new { @class = "text-danger" })
+                                            @*<input class="input--style-4" type="text" name="TybeG">*@
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row row-space">
+                                <div class="col-2">
+                                    <div class="input-group">
+                                        <label class="label">عدد الأجهزة</label>
+                                        <div class="p-t-10">
+                                            @Html.EditorFor(model => model.NumberDevice, new { htmlAttributes = new { @class = "input--style-4 ", @type = "number" } })
+                                            @Html.ValidationMessageFor(model => model.NumberDevice, "", new { @class = "text-danger" })
+                                            @*<input class="input--style-4" type="number" name="NumberG">*@
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-2">
+
+                                <div class="input-group">
+                                    <label class="label">توفر انترنت في المعمل</label>
+
+                                    <div class="p-t-10">
+                                        @*<label class="radio-container m-r-45">*@
+                                      
+
+                                            @Html.EditorFor(model => model.internet)
+                                            @Html.ValidationMessageFor(model => model.internet, "", new { @class = "text-danger"  })
+                                            @*<input type="radio" checked="checked" name="gender" value="gg">*@
+                                           
+                                        @*</label>*@
+
+
+                                    </div>
+                                </div>
+
+
+                            </div>
+                            <div class="col-2">
+
+                                <div class="input-group">
+                                    <label class="label">توفر مكان لمعمل إضافي</label>
+                                    <div class="p-t-10">
+                                        @*<label class="radio-container m-r-45">*@
+
+                                       
+                                           
+                                            @Html.EditorFor(model => model.Room)
+                                            @Html.ValidationMessageFor(model => model.Room, "", new { @class = "text-danger" })
+                                            @*<input type="radio" name="gen" value="1">
+                                                <span class="checkmark"></span>*@
+                                        @*</label>*@
+                                    </div>
+                                </div>
+                                <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script>
+                                <script src="//ajax.aspnetcdn.com/ajax/jquery.validate/1.13.1/jquery.validate.js"></script>
+                                <script src="//ajax.aspnetcdn.com/ajax/mvc/5.2.3/jquery.validate.unobtrusive.js"></script>
+
+                                  <script>
+		                            	// extend jquery range validator to work for required checkboxes
+			                              var defaultRangeValidator = $.validator.methods.range;
+		                                	$.validator.methods.range = function(value, element, param) {
+		                              		if(element.type === 'checkbox') {
+				                        	// if it's a checkbox return true if it is checked
+			                        		return element.checked;
+			                            	} else {
+					                            // otherwise run the default validation function
+					                        return defaultRangeValidator.call(this, value, element, param);
+			                            	}   
+		                                	}
+                                    </script>
+
+                            </div>
+                            <div class="row row-space">
+                                <input type="submit" value="اضافة" class="login100-form-btn" />
+                                @*<button class="login100-form-btn" type="submit">اضافة</button>*@
+                            </div>
+                            @*</form>*@
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Jquery JS-->
+    <!-- Jquery JS-->
+    <script src="~/vendor/jquery/jquery.min.js"></script>
+    <!-- Vendor JS-->
+    <script src="~/vendor/select2/select2.min.js"></script>
+    <script src="~/vendor/datepicker/moment.min.js"></script>
+    <script src="~/vendor/datepicker/daterangepicker.js"></script>
+
+    <!-- Main JS-->
+    <script src="~/Scripts/global.js"></script>
+</body><!-- This templates was made by Colorlib (https://colorlib.com) -->
+</html>
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
+
+

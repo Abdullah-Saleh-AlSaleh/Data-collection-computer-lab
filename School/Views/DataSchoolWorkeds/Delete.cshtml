@@ -1,0 +1,88 @@
+﻿@model School.Models.DataSchoolWorked
+
+@{
+    ViewBag.Title = "Delete";
+}
+
+<h2>Delete</h2>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>DataSchoolWorked</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.NumberS)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.NumberS)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ReceivedDate)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.ReceivedDate)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.TeypDevice)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.TeypDevice)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.NumberDevice)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.NumberDevice)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Yse)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Yse)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ON)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.ON)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Yse2)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Yse2)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ON2)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.ON2)
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-default" /> |
+            @Html.ActionLink("Back to List", "Index")
+        </div>
+    }
+</div>

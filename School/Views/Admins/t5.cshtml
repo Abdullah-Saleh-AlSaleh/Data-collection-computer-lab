@@ -1,0 +1,36 @@
+﻿@model IEnumerable<School.Models.DataSchoolWorked>
+<div dir="rtl">
+    <h1>بيان بالمعامل التي لا يتوفر فيها انترنت</h1>
+    <table class="table" >
+
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Schcool.SchoolName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NumberS)
+            </th>
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolId)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Schcool.SchoolName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.NumberS)
+                </td>
+            </tr>
+        }
+
+    </table>
+
+</div>

@@ -1,0 +1,40 @@
+﻿@model IEnumerable<School.Models.DataSchcool>
+
+<div dir="rtl">
+    
+    <h1>بيان بأسماء المدارس التي بحاجة الى معمل إضافي</h1>
+    <table class="table">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolName)
+            </th>
+
+
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            @ViewBag.e
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolId)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolName)
+                </td>
+
+                <td>
+                    لا
+                </td>
+
+
+            </tr>
+        }
+
+    </table>
+</div>
+

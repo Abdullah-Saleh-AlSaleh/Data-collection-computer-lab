@@ -1,0 +1,115 @@
+﻿@model IEnumerable<School.Models.DataSchoolWorked>
+
+
+
+<html lang="en" dir="rtl">
+<head>
+    <title>Login V16</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    @*<link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Scripts/jquery-3.3.1.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>*@
+    <!--===============================================================================================-->
+</head>
+<body>
+
+
+
+            <!----------------------------------------------------->
+           
+    
+                        <p> التعديل على المعامل</p>
+      @using (Html.BeginForm("Search", "Admins", FormMethod.Post))
+                        {
+                            <input type="text" name="searchName" id="searchName"
+                                   placeholder="ابحث هنا.." />
+                            <input type="submit" value="بحث"/>
+
+                        }
+   
+                        
+                        المعامل
+                    
+                        <table class="table">
+                            <tr>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.Schcool.SchoolId)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.Schcool.SchoolName)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.NumberSubscribersId)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.NumberS)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.ReceivedDate)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.TeypDevice)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.NumberDevice)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.internet)
+                                </th>
+                                <th>
+                                    @Html.DisplayNameFor(model => model.Room)
+                                </th>
+
+                                <th></th>
+                            </tr>
+
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.Schcool.SchoolId)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.Schcool.SchoolName)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.NumberSubscribersId)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.NumberS)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.ReceivedDate)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.TeypDevice)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.NumberDevice)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.internet)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.Room)
+                                    </td>
+                              
+                                    <td>
+                                        @Html.ActionLink("تعديل", "IndexEdit","DataSchoolWorkeds") 
+                                  
+                                    </td>
+                                </tr>
+                            }
+
+                        </table>
+
+  
+
+
+
+
+    <!--===============================================================================================-->
+    
+</body>
+</html>

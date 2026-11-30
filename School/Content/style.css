@@ -1,0 +1,284 @@
+    html,
+    body {
+        height: 100%;
+    }
+    body {
+        background-color: #252830;
+        color: white;
+        font-family: "Lato";
+        position: relative;
+        overflow: hidden;
+
+    }
+    @font-face {
+      font-family: 'GEThameen';
+      src: url('landing/font/GEThameen-DemiBold.eot?81411578');
+      src: url('landing/font/GEThameen-DemiBold.eot?81411578#iefix') format('embedded-opentype'),
+           url('landing/font/GEThameen-DemiBold.woff?81411578') format('woff'),
+           url('landing/font/GEThameen-DemiBold.ttf?81411578') format('truetype'),
+           url('landing/font/GEThameen-DemiBold.svg?81411578#fontello') format('svg');
+      font-weight: normal;
+      font-style: normal;
+    }
+    .main-container {
+        display: table;
+        width: 100%;
+        height: 100%;
+        background: url("../img/uu.jpg") no-repeat center;
+        background-size: cover;
+        position: relative;
+    }
+    .main-container-child{
+        display: table-cell;
+        vertical-align: middle;
+        text-align: center;
+    }
+    .main-container-child:before{
+        content: '';
+        display: block;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 0;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+    .main-header{
+        position: relative;
+    }
+    .main-header h1{
+        color: #fff;
+        font-size: 56px;
+        font-family: 'GEThameen', Arial;
+        font-weight: normal;  
+        text-transform: uppercase; 
+        -webkit-text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+           -moz-text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    .main-header p{
+        color: #fff;
+        font-size: 18px;
+        font-family: 'GEThameen', Arial;
+        font-weight: normal;        
+    }
+    .flex-parent{
+        display: flex;
+        justify-content: center;
+        flex-direction: row-reverse;        
+    }
+    .figure-wrapper {        
+        display: inline-block;
+        position: relative;
+        visibility: hidden;
+        -webkit-animation-delay: 0.2s;
+           -moz-animation-delay: 0.2s;
+                animation-delay: 0.2s;
+        margin: 2%;
+    }
+    .figure-wrapper-indi{
+        padding: 0;
+    }
+    .figure-wrapper-indi a,
+    .figure-wrapper-busi a{        
+        -webkit-transition: background 0.4s ease-out;
+           -moz-transition: background 0.4s ease-out;
+                transition: background 0.4s ease-out;
+    }
+    .figure-wrapper-indi a:hover,
+    .figure-wrapper-busi a:hover{
+        text-decoration: none;
+    }
+    .figure-wrapper-busi{
+        padding: 0;
+    }
+    .figure-wrapper-busi a:hover{
+       text-decoration: none !important;
+    }
+    .figure-wrapper a {
+        display: table;
+        width: 100%;
+        height: 100%;
+        position: relative;
+    }
+    .figure-wrapper a > span{
+        display: table-cell;
+        height: 100%;
+        vertical-align: middle;
+        text-align: center;        
+        color: #fff;
+        cursor: pointer;
+    }
+    .figure-wrapper a img{
+        width: 200px;
+        margin: 0px 33px;
+        -webkit-transition: all 0.2s cubic-bezier(.25, .8, .25, 1);   
+           -moz-transition: all 0.2s cubic-bezier(.25, .8, .25, 1);  
+                transition: all 0.2s cubic-bezier(.25, .8, .25, 1);  
+    }
+    .figure-wrapper a b{
+        display: block;
+        font-size: 22px;
+        font-family: 'GEThameen', Arial;
+        font-weight: normal;
+        margin: 30px 0 0;        
+        -webkit-transition: all 0.2s cubic-bezier(.25, .8, .25, 1);   
+           -moz-transition: all 0.2s cubic-bezier(.25, .8, .25, 1);   
+                transition: all 0.2s cubic-bezier(.25, .8, .25, 1);   
+        -webkit-text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+           -moz-text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    .figure-wrapper a b.ar{
+        font-size: 22px;
+    }
+    .figure-wrapper a b + b{
+        margin-top: 0;
+    }
+    .figure-wrapper a strong{
+        display: inline-block;
+        border-radius: 6px;     
+        overflow: hidden;
+        background-color: rgba(255, 255, 255, 0.8);
+        -webkit-box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.15), 0 15px 12px rgba(0, 0, 0, 0.15);
+           -moz-box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.15), 0 15px 12px rgba(0, 0, 0, 0.15);
+                box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.15), 0 15px 12px rgba(0, 0, 0, 0.15);
+        -webkit-transition: all 0.6s cubic-bezier(.25, .8, .25, 1);   
+           -moz-transition: all 0.6s cubic-bezier(.25, .8, .25, 1);   
+                transition: all 0.6s cubic-bezier(.25, .8, .25, 1);   
+    }
+    .no-touch_screen .figure-wrapper a:hover strong{
+        -webkit-box-shadow: 0 0 48px rgba(0, 0, 0, 0.15), 0 30px 24px rgba(0, 0, 0, 0.15);
+           -moz-box-shadow: 0 0 48px rgba(0, 0, 0, 0.15), 0 30px 24px rgba(0, 0, 0, 0.15);
+                box-shadow: 0 0 48px rgba(0, 0, 0, 0.15), 0 30px 24px rgba(0, 0, 0, 0.15);
+    }
+    .figure-wrapper .txt-header > div{
+        padding: 9px 0;
+    }
+    .figure-wrapper .txt-header p{
+        margin: 0;
+        font-size: 20px;
+        line-height: 1.2;
+        font-family: Arial;
+        font-weight: normal;
+    }
+    .figure-wrapper .txt-header p.ar{
+        font-family: 'GEThameen', Arial;        
+    }
+    .figure-wrapper-busi .txt-header > div{
+        background-color:darkblue;
+    }
+    .figure-wrapper-indi .txt-header > div{
+                background-color:darkblue;
+    }
+    .no-touch_screen .figure-wrapper-busi a:hover strong{
+        background-color: rgba(51, 127, 200, 0.3);
+    }
+    .no-touch_screen .figure-wrapper-indi a:hover strong{
+        background-color: rgba(51, 127, 200, 0.3);
+    }
+    .flip-container{
+        perspective: 1000px;
+    }
+    .no-touch_screen .flip-container:hover .flipper,
+    .no-touch_screen .flip-container.hover .flipper{
+        -webkit-transform: rotateY(180deg);
+           -moz-transform: rotateY(180deg);
+                transform: rotateY(180deg);
+    }
+    .flip-container, .front, .back{
+        width: 266px;
+        height: 200px;
+    }
+    .flipper{
+        -webkit-transition: 0.6s;
+           -moz-transition: 0.6s;
+                transition: 0.6s;
+        -webkit-transform-style: preserve-3d;
+           -moz-transform-style: preserve-3d;
+                transform-style: preserve-3d;
+        position: relative;
+    }
+    .front, .back{
+        -webkit-perspective: 0;
+        -webkit-backface-visibility: hidden;
+        -webkit-transform: translate3d(0,0,0);
+        visibility: visible;
+        backface-visibility: hidden;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+    .front{
+        z-index: 2;
+        -webkit-transform: rotateY(0deg);
+           -moz-transform: rotateY(0deg);
+                transform: rotateY(0deg);
+        background: rgba(255, 255, 255, 0);
+    }
+    .back{
+        -webkit-transform: rotateY(180deg);
+           -moz-transform: rotateY(180deg);
+                transform: rotateY(180deg);
+        background-color: rgba(255, 255, 255, 0);
+    }
+    @media screen and (max-width: 991px) {
+        .figure-wrapper {
+            height: 50%;
+        }
+        .flip-container, .front, .back{
+            width: 206px !important;
+            height: 150px !important;
+        }
+        .figure-wrapper a img{
+            width: 150px;     
+        }  
+        .figure-wrapper a b{
+            margin-top: 10px;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        body{
+            overflow-y: initial;
+        }
+        .flip-container, .front, .back{
+            width: 186px !important;
+            height: 120px !important;
+        }
+        .figure-wrapper a img{
+            width: 120px;     
+        }
+        .figure-wrapper a b{
+            font-size: 20px !important;
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .main-header{
+            display: none;
+        }
+        .figure-wrapper{
+            display: block;
+            margin: 0;
+            padding: 20px 0;
+        }
+        .flip-container, .front, .back{
+            width: 136px !important;
+            height: 100px !important;
+        }
+        .figure-wrapper a img{
+            width: 100px;
+            margin: 0 18px;  
+        }  
+        .txt-wrapper{
+            background: rgba(0, 0, 0, 0.2);
+            padding: 9px;
+            margin: 12px 0 0;            
+        }
+        .flex-parent,
+        .flex-wrapper{
+            display: block;
+            height: 100%;
+        }
+    }

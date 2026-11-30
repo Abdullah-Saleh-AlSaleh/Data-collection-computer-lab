@@ -1,0 +1,114 @@
+﻿@model IEnumerable<School.Models.DataSchcool>
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdn.rtlcss.com/bootstrap/v4.2.1/css/bootstrap.min.css" integrity="sha384-vus3nQHTD+5mpDiZ4rkEPlnkcyTP+49BhJ4wJeJunw06ZAp+wzzeBPUXr42fi8If" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://cdn.rtlcss.com/bootstrap/v4.2.1/js/bootstrap.min.js" integrity="sha384-a9xOd0rz8w0J8zqj1qJic7GPFfyMfoiuDjC9rqXlVOcGO/dmRqzMn34gZYDTel8k" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <table class="table table-striped table-bordered table-hover table-condensed">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolId)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolTeyp)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolTeyp1)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolNumberPhone)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolEmail)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NumberStudent)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NumberClasses)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NameManageSchool)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NumberPhoneManageSchool)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NameTeacherSchool)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NumberPhoneTeacherSchool)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolGuard)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SchoolGuardNumberPhone)
+            </th>
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolId)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolTeyp)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolTeyp1)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolNumberPhone)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolEmail)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.NumberStudent)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.NumberClasses)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.NameManageSchool)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.NumberPhoneManageSchool)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.NameTeacherSchool)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.NumberPhoneTeacherSchool)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolGuard)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SchoolGuardNumberPhone)
+                </td>
+                <td>
+                    @Html.ActionLink("Edit", "Edit", new { id = item.SchoolId })
+
+                </td>
+            </tr>
+        }
+
+    </table>
+</body>
+
+</html>

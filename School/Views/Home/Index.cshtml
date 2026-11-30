@@ -1,0 +1,111 @@
+﻿
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>المعامل المدرسية</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="shortcut icon" type="image/x-icon" href="landing/img/favicon.ico">
+    <!-- Place favicon.ico in the root directory -->
+    <link rel="stylesheet" href="~/Content/reset.min.css">
+    <link rel="stylesheet" href="~/Content/bootstrap.min.css">
+    <link rel="stylesheet" href="~/Content/animate.css">
+    <link rel="stylesheet" href="~/Content/style.css">
+
+    <script type="text/javascript" src="js\main.js" charset="UTF-8"></script>
+</head>
+
+
+<body>
+
+
+
+    <div class="container-fluid main-container wow fadeIn" style="padding: 0;">
+        <div class="main-container-child">
+            <!--             <div class="wow fadeIn main-header" data-wow-delay="0.8s">
+                            <h1>Absher Platform</h1>
+                        </div> -->
+            <div class="flex-wrapper">
+                <div class="flex-parent">
+                    <div class="wow fadeInRight figure-wrapper figure-wrapper-indi">
+                        <a href="~/DataSchcools/Index">
+                            <span>
+                                <em>
+                                    <strong>
+                                        <div class="flip-container">
+                                            <div class="flipper">
+                                                <div class="front">
+                                                    <img src="~/img/hh.png" class="img-normal">
+                                                </div>
+                                                <div class="back">
+                                                    <img src="~/img/hh.png" class="img-hover">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="txt-header">
+                                            <div>
+                                                <p class="ar">مدرسة</p>
+
+                                            </div>
+                                        </div>
+                                    </strong>
+                                </em>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="wow fadeInLeft figure-wrapper figure-wrapper-busi">
+                        <a href="Admins/Index">
+                            <span>
+                                <em>
+                                    <strong>
+                                        <div class="flip-container">
+                                            <div class="flipper">
+                                                <div class="front">
+                                                    <img src="~/img/gg.png" class="img-normal">
+                                                </div>
+                                                <div class="back">
+                                                    <img src="~/img/gg.png" class="img-hover">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="txt-header">
+                                            <div>
+                                                <p class="ar">مشرف</p>
+                                            </div>
+                                        </div>
+                                    </strong>
+                                </em>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    @using Microsoft.AspNet.Identity
+    @{
+        var s = User.Identity.GetUserName();
+        Console.WriteLine(s);
+    }
+    <script src="~/Scripts/jquery-1.12.4.min.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+    <script src="~/Scripts/wow.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            //Check Touch Devices
+            if (is_touch_screen = 'ontouchstart' in document.documentElement) {
+                $('body').addClass('touch_screen');
+            } else {
+                $('body').addClass('no-touch_screen');
+            }
+            //Initialize WOW.js
+            new WOW().init();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+﻿@model IEnumerable<School.Models.Admin>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolTeyp)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolTeyp1)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolNumberPhone)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolEmail)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberStudent)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberClasses)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NameManageSchool)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberPhoneManageSchool)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NameTeacherSchool)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberPhoneTeacherSchool)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolGuard)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SchoolGuardNumberPhone)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberSubscribersId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberS)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ReceivedDate)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.TeypDevice)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NumberDevice)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Yse)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ON)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.AdminSchoolReportsId)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolId)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolName)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolTeyp)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolTeyp1)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolNumberPhone)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolEmail)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberStudent)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberClasses)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NameManageSchool)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberPhoneManageSchool)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NameTeacherSchool)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberPhoneTeacherSchool)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolGuard)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SchoolGuardNumberPhone)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberSubscribersId)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberS)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.ReceivedDate)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.TeypDevice)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.NumberDevice)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Yse)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.ON)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.AdminSchoolReportsId)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.id }) |
+            @Html.ActionLink("Details", "Details", new { id=item.id }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.id })
+        </td>
+    </tr>
+}
+
+</table>
